@@ -1,0 +1,5 @@
+{
+  "name": "LoRA Dataset Tagger",
+  "description": "A powerful tool for creating LoRA datasets. Batch process Stable Diffusion PNGs, extract and clean prompts, edit tags, and export formatted datasets with a visual reference report.",
+  "requestFramePermissions": []
+}
